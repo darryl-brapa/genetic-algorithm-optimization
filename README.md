@@ -1,2 +1,26 @@
-# genetic-algorithm-optimization
-Computational optimization
+# Genetic Algorithm Optimization
+
+**Darryl Brown | Engineering Physics, Tecnológico de Costa Rica**
+
+## Overview
+
+Binary chromosome encoding, crossover, mutation and fitness evaluation for two bounded two-variable objectives.
+
+## Getting started
+
+Clone this repository and run:
+
+```bash
+python -m pip install -r requirements.txt
+jupyter notebook notebooks/project.ipynb
+```
+
+[Open the academic notebook](notebooks/project.ipynb). Original cell source is preserved; cached outputs and platform metadata were removed. Run cells in order; interactive inputs or widgets may be required. Dependencies are unpinned and not yet validated.
+
+## Technical review and limitations
+
+Random parent sampling is not fitness-based tournament selection. Population size, mutation aliasing, seeds and objective-specific bounds require review. Global optimality is not established.
+
+This academic notebook has received a preliminary source review, but has not been executed or independently validated for this release.
+
+[Author profile](https://github.com/darryl-brapa) · [Original portfolio](https://drive.google.com/drive/folders/1vthIRYNlqYG0z2O9dUxXrM33D2x9GMQ6?usp=sharing)
